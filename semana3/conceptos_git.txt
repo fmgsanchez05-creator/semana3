@@ -1,0 +1,8 @@
+Repositorio
+Un repositorio es el lugar donde se guarda un proyecto y todos los archivos que hacen parte de él. Se puede ver como una carpeta organizada donde se almacena el trabajo que vamos realizando.
+
+Commit
+Un commit es una forma de guardar los cambios que hacemos en un proyecto. Es como dejar un registro o una nota para recordar qué fue lo que se modificó en ese momento.
+
+Push
+Un push sirve para enviar los cambios que hemos guardado en nuestro proyecto a una plataforma como GitHub. De esta manera otras personas también pueden ver el trabajo actualizado.
